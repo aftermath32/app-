@@ -1,0 +1,1 @@
+{"name":"Qyvorix GTA Companion","short_name":"GTA Companion","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#070816","theme_color":"#070816","icons":[]}
