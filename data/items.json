@@ -1,0 +1,1003 @@
+{
+  "vehicles": [
+    {
+      "name": "Armoured Kuruma",
+      "category": "Sports",
+      "price": "$698,250"
+    },
+    {
+      "name": "Kosatka Sparrow",
+      "category": "Helicopter",
+      "price": "$1,815,000"
+    },
+    {
+      "name": "Oppressor Mk II",
+      "category": "Motorcycle",
+      "price": "$8,000,000+"
+    },
+    {
+      "name": "Toreador",
+      "category": "Sports Classic",
+      "price": "$4,250,000"
+    },
+    {
+      "name": "Deluxo",
+      "category": "Sports Classic",
+      "price": "$5,750,000"
+    },
+    {
+      "name": "Scramjet",
+      "category": "Super",
+      "price": "$4,628,400"
+    },
+    {
+      "name": "Vigilante",
+      "category": "Super",
+      "price": "$3,750,000"
+    },
+    {
+      "name": "Nightshark",
+      "category": "Off-Road",
+      "price": "$1,245,000"
+    },
+    {
+      "name": "Insurgent Pick-Up Custom",
+      "category": "Off-Road",
+      "price": "$1,795,500"
+    },
+    {
+      "name": "Buffalo STX",
+      "category": "Muscle",
+      "price": "$2,150,000"
+    },
+    {
+      "name": "Weaponized Tampa",
+      "category": "Muscle",
+      "price": "$2,108,050"
+    },
+    {
+      "name": "Sultan RS Classic",
+      "category": "Sports",
+      "price": "$1,789,000"
+    },
+    {
+      "name": "Zentorno",
+      "category": "Super",
+      "price": "$725,000"
+    },
+    {
+      "name": "Itali RSX",
+      "category": "Sports",
+      "price": "$3,465,000"
+    },
+    {
+      "name": "Pariah",
+      "category": "Sports",
+      "price": "$1,420,000"
+    },
+    {
+      "name": "Krieger",
+      "category": "Super",
+      "price": "$2,875,000"
+    },
+    {
+      "name": "Emerus",
+      "category": "Super",
+      "price": "$2,750,000"
+    },
+    {
+      "name": "Torero XO",
+      "category": "Super",
+      "price": "$2,890,000"
+    },
+    {
+      "name": "S80RR",
+      "category": "Super",
+      "price": "$2,575,000"
+    },
+    {
+      "name": "Banshee 900R",
+      "category": "Super",
+      "price": "$565,000+"
+    },
+    {
+      "name": "Duke O'Death",
+      "category": "Muscle",
+      "price": "Free/$665,000"
+    },
+    {
+      "name": "Kuruma",
+      "category": "Sports",
+      "price": "$126,350"
+    },
+    {
+      "name": "Jester RR",
+      "category": "Sports",
+      "price": "$1,970,000"
+    },
+    {
+      "name": "Comet S2",
+      "category": "Sports",
+      "price": "$1,878,000"
+    },
+    {
+      "name": "Calico GTF",
+      "category": "Sports",
+      "price": "$1,995,000"
+    },
+    {
+      "name": "Elegy Retro Custom",
+      "category": "Sports",
+      "price": "$904,000+"
+    },
+    {
+      "name": "Entity MT",
+      "category": "Super",
+      "price": "$2,355,000"
+    },
+    {
+      "name": "Ignus",
+      "category": "Super",
+      "price": "$2,765,000"
+    },
+    {
+      "name": "Champion",
+      "category": "Super",
+      "price": "$2,995,000"
+    },
+    {
+      "name": "Omnis e-GT",
+      "category": "Sports",
+      "price": "$1,795,000"
+    },
+    {
+      "name": "Patriot Mil-Spec",
+      "category": "Off-Road",
+      "price": "$1,710,000"
+    },
+    {
+      "name": "Jubilee",
+      "category": "SUV",
+      "price": "$1,650,000"
+    },
+    {
+      "name": "Deity",
+      "category": "Sedan",
+      "price": "$1,845,000"
+    },
+    {
+      "name": "Akula",
+      "category": "Helicopter",
+      "price": "$4,500,000"
+    },
+    {
+      "name": "Buzzard Attack Chopper",
+      "category": "Helicopter",
+      "price": "$1,750,000"
+    },
+    {
+      "name": "Savage",
+      "category": "Helicopter",
+      "price": "$2,593,500"
+    },
+    {
+      "name": "Hydra",
+      "category": "Plane",
+      "price": "$3,990,000"
+    },
+    {
+      "name": "P-996 LAZER",
+      "category": "Plane",
+      "price": "$6,500,000"
+    },
+    {
+      "name": "Raiju",
+      "category": "Plane",
+      "price": "$6,855,000"
+    },
+    {
+      "name": "B-11 Strikeforce",
+      "category": "Plane",
+      "price": "$3,800,000"
+    },
+    {
+      "name": "Tula",
+      "category": "Plane",
+      "price": "$5,173,700"
+    },
+    {
+      "name": "Avenger",
+      "category": "Service",
+      "price": "$3,450,000+"
+    },
+    {
+      "name": "MOC",
+      "category": "Service",
+      "price": "$1,225,000+"
+    },
+    {
+      "name": "Terrorbyte",
+      "category": "Service",
+      "price": "$1,375,000+"
+    },
+    {
+      "name": "Brickade 6x6",
+      "category": "Service",
+      "price": "Acid Lab"
+    },
+    {
+      "name": "Phantom Wedge",
+      "category": "Special",
+      "price": "$2,553,600"
+    },
+    {
+      "name": "Ramp Buggy",
+      "category": "Special",
+      "price": "$3,192,000"
+    },
+    {
+      "name": "Ruiner 2000",
+      "category": "Special",
+      "price": "$5,745,600"
+    },
+    {
+      "name": "Stromberg",
+      "category": "Sports Classic",
+      "price": "$3,185,350"
+    },
+    {
+      "name": "Cargobob",
+      "category": "Helicopter",
+      "price": "$1,790,000"
+    }
+  ],
+  "businesses": [
+    {
+      "name": "CEO Office"
+    },
+    {
+      "name": "Special Cargo Warehouse"
+    },
+    {
+      "name": "Vehicle Warehouse"
+    },
+    {
+      "name": "Bunker"
+    },
+    {
+      "name": "Hangar"
+    },
+    {
+      "name": "MC Clubhouse"
+    },
+    {
+      "name": "Cocaine Lockup"
+    },
+    {
+      "name": "Meth Lab"
+    },
+    {
+      "name": "Counterfeit Cash Factory"
+    },
+    {
+      "name": "Weed Farm"
+    },
+    {
+      "name": "Document Forgery Office"
+    },
+    {
+      "name": "Nightclub"
+    },
+    {
+      "name": "Arcade"
+    },
+    {
+      "name": "Auto Shop"
+    },
+    {
+      "name": "Agency"
+    },
+    {
+      "name": "Kosatka"
+    },
+    {
+      "name": "Acid Lab"
+    },
+    {
+      "name": "Salvage Yard"
+    },
+    {
+      "name": "Bail Office"
+    },
+    {
+      "name": "Garment Factory"
+    },
+    {
+      "name": "Facility"
+    },
+    {
+      "name": "Arena Workshop"
+    },
+    {
+      "name": "Casino Penthouse"
+    },
+    {
+      "name": "High-End Apartment"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Pistol"
+    },
+    {
+      "name": "Combat Pistol"
+    },
+    {
+      "name": "AP Pistol"
+    },
+    {
+      "name": "Heavy Pistol"
+    },
+    {
+      "name": "SNS Pistol"
+    },
+    {
+      "name": "Pistol .50"
+    },
+    {
+      "name": "Vintage Pistol"
+    },
+    {
+      "name": "Ceramic Pistol"
+    },
+    {
+      "name": "Stun Gun"
+    },
+    {
+      "name": "Micro SMG"
+    },
+    {
+      "name": "SMG"
+    },
+    {
+      "name": "Assault SMG"
+    },
+    {
+      "name": "Combat PDW"
+    },
+    {
+      "name": "Machine Pistol"
+    },
+    {
+      "name": "Mini SMG"
+    },
+    {
+      "name": "Pump Shotgun"
+    },
+    {
+      "name": "Sawed-Off Shotgun"
+    },
+    {
+      "name": "Assault Shotgun"
+    },
+    {
+      "name": "Bullpup Shotgun"
+    },
+    {
+      "name": "Heavy Shotgun"
+    },
+    {
+      "name": "Combat Shotgun"
+    },
+    {
+      "name": "Assault Rifle"
+    },
+    {
+      "name": "Carbine Rifle"
+    },
+    {
+      "name": "Advanced Rifle"
+    },
+    {
+      "name": "Special Carbine"
+    },
+    {
+      "name": "Bullpup Rifle"
+    },
+    {
+      "name": "Compact Rifle"
+    },
+    {
+      "name": "Military Rifle"
+    },
+    {
+      "name": "Heavy Rifle"
+    },
+    {
+      "name": "Tactical Rifle"
+    },
+    {
+      "name": "MG"
+    },
+    {
+      "name": "Combat MG"
+    },
+    {
+      "name": "Gusenberg Sweeper"
+    },
+    {
+      "name": "Sniper Rifle"
+    },
+    {
+      "name": "Heavy Sniper"
+    },
+    {
+      "name": "Marksman Rifle"
+    },
+    {
+      "name": "RPG"
+    },
+    {
+      "name": "Grenade Launcher"
+    },
+    {
+      "name": "Minigun"
+    },
+    {
+      "name": "Homing Launcher"
+    },
+    {
+      "name": "Compact EMP Launcher"
+    },
+    {
+      "name": "Railgun"
+    },
+    {
+      "name": "Widowmaker"
+    },
+    {
+      "name": "Grenade"
+    },
+    {
+      "name": "Sticky Bomb"
+    },
+    {
+      "name": "Proximity Mine"
+    },
+    {
+      "name": "Molotov"
+    },
+    {
+      "name": "Pipe Bomb"
+    },
+    {
+      "name": "Tear Gas"
+    },
+    {
+      "name": "Knife"
+    },
+    {
+      "name": "Baseball Bat"
+    },
+    {
+      "name": "Crowbar"
+    },
+    {
+      "name": "Machete"
+    },
+    {
+      "name": "Hatchet"
+    },
+    {
+      "name": "Switchblade"
+    },
+    {
+      "name": "Knuckle Duster"
+    },
+    {
+      "name": "Stone Hatchet"
+    },
+    {
+      "name": "Pistol Mk II"
+    },
+    {
+      "name": "SMG Mk II"
+    },
+    {
+      "name": "Pump Shotgun Mk II"
+    },
+    {
+      "name": "Assault Rifle Mk II"
+    },
+    {
+      "name": "Carbine Rifle Mk II"
+    },
+    {
+      "name": "Special Carbine Mk II"
+    },
+    {
+      "name": "Bullpup Rifle Mk II"
+    },
+    {
+      "name": "Combat MG Mk II"
+    },
+    {
+      "name": "Heavy Sniper Mk II"
+    },
+    {
+      "name": "Marksman Rifle Mk II"
+    }
+  ],
+  "heists": [
+    {
+      "name": "Fleeca Job",
+      "tasks": [
+        "Scope Out",
+        "Kuruma",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Prison Break",
+      "tasks": [
+        "Plane",
+        "Bus",
+        "Station",
+        "Wet Work",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Humane Labs Raid",
+      "tasks": [
+        "Key Codes",
+        "Insurgents",
+        "EMP",
+        "Valkyrie",
+        "Deliver EMP",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Series A Funding",
+      "tasks": [
+        "Coke",
+        "Trash Truck",
+        "Bikers",
+        "Weed",
+        "Steal Meth",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Pacific Standard",
+      "tasks": [
+        "Vans",
+        "Signal",
+        "Hack",
+        "Convoy",
+        "Bikes",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Doomsday Act I",
+      "tasks": [
+        "Data Breaches",
+        "Dead Courier",
+        "Signal Intercepts",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Doomsday Act II",
+      "tasks": [
+        "Avenger",
+        "Rescue ULP",
+        "Salvage Hard Drives",
+        "Submarine Recon",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Doomsday Act III",
+      "tasks": [
+        "Rescue Agent 14",
+        "Escort ULP",
+        "Barrage",
+        "Khanjali",
+        "Air Defenses",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Diamond Casino Heist",
+      "tasks": [
+        "Scope Casino",
+        "Vault Contents",
+        "Approach Setups",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Cayo Perico Heist",
+      "tasks": [
+        "Gather Intel",
+        "Approach Vehicle",
+        "Equipment",
+        "Weapons",
+        "Disruption",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Cluckin' Bell Farm Raid",
+      "tasks": [
+        "Slush Fund",
+        "Breaking and Entering",
+        "Concealed Weapons",
+        "Hit and Run",
+        "Disorganized Crime",
+        "Scene of the Crime"
+      ]
+    },
+    {
+      "name": "The Contract",
+      "tasks": [
+        "Data Leaks",
+        "Nightlife Leak",
+        "High Society Leak",
+        "South Central Leak",
+        "Don't Mess With Dre"
+      ]
+    },
+    {
+      "name": "Short Trips",
+      "tasks": [
+        "Seed Capital",
+        "Fire It Up",
+        "OG Kush"
+      ]
+    },
+    {
+      "name": "FIB Files",
+      "tasks": [
+        "Setup/Prep Work",
+        "File Mission 1",
+        "File Mission 2",
+        "File Mission 3",
+        "Finale"
+      ]
+    },
+    {
+      "name": "Oscar Guzman Flies Again",
+      "tasks": [
+        "Intro",
+        "Aircraft Work",
+        "Finale"
+      ]
+    },
+    {
+      "name": "No Way Out",
+      "tasks": [
+        "Mission Complete"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "name": "First Step",
+      "description": "Complete any checklist item."
+    },
+    {
+      "name": "First Business",
+      "description": "Own 1 business."
+    },
+    {
+      "name": "Business King",
+      "description": "Own every business."
+    },
+    {
+      "name": "First Ride",
+      "description": "Own 1 tracked vehicle."
+    },
+    {
+      "name": "Garage Flex",
+      "description": "Own 10 vehicles."
+    },
+    {
+      "name": "Vehicle Collector",
+      "description": "Own all 50 tracked vehicles."
+    },
+    {
+      "name": "Armed Up",
+      "description": "Own 10 weapons."
+    },
+    {
+      "name": "Weapon Collector",
+      "description": "Own every weapon."
+    },
+    {
+      "name": "First Heist",
+      "description": "Complete 1 heist task."
+    },
+    {
+      "name": "Heist Grinder",
+      "description": "Complete 25 heist tasks."
+    },
+    {
+      "name": "Mastermind Energy",
+      "description": "Complete every heist task."
+    },
+    {
+      "name": "Millionaire",
+      "description": "Reach $1,000,000 cash."
+    },
+    {
+      "name": "Big Spender",
+      "description": "Track $10,000,000 spent."
+    },
+    {
+      "name": "Clean Run",
+      "description": "Have 0 deaths."
+    },
+    {
+      "name": "Qyvorix Upload",
+      "description": "Save your first episode note."
+    },
+    {
+      "name": "Halfway There",
+      "description": "Reach 50% overall completion."
+    },
+    {
+      "name": "Legendary",
+      "description": "Reach 100% overall completion."
+    }
+  ],
+  "businessUpgrades": {
+    "CEO Office": [
+      "Office Garage",
+      "Office Garage 2",
+      "Office Garage 3",
+      "Accommodation",
+      "Gun Locker",
+      "Safe"
+    ],
+    "Special Cargo Warehouse": [
+      "Small Warehouse",
+      "Medium Warehouse",
+      "Large Warehouse",
+      "Warehouse Staff",
+      "Delivery Vehicle Upgrade"
+    ],
+    "Vehicle Warehouse": [
+      "Vehicle Workshop",
+      "Special Vehicle Storage",
+      "Interior Style"
+    ],
+    "Bunker": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade",
+      "Shooting Range",
+      "Gun Locker",
+      "Transportation"
+    ],
+    "Hangar": [
+      "Workshop",
+      "Living Quarters",
+      "Floor Graphics",
+      "Lighting",
+      "Storage Upgrade"
+    ],
+    "MC Clubhouse": [
+      "Custom Bike Shop",
+      "Gun Locker",
+      "Clubhouse Style",
+      "Mural",
+      "Name"
+    ],
+    "Cocaine Lockup": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade"
+    ],
+    "Meth Lab": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade"
+    ],
+    "Counterfeit Cash Factory": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade"
+    ],
+    "Weed Farm": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade"
+    ],
+    "Document Forgery Office": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade"
+    ],
+    "Nightclub": [
+      "Equipment Upgrade",
+      "Staff Upgrade",
+      "Security Upgrade",
+      "Technician 1",
+      "Technician 2",
+      "Technician 3",
+      "Technician 4",
+      "Technician 5",
+      "Storage Floor 1",
+      "Storage Floor 2",
+      "Storage Floor 3",
+      "Storage Floor 4",
+      "Garage Floor 1",
+      "Garage Floor 2",
+      "Garage Floor 3"
+    ],
+    "Arcade": [
+      "Master Control Terminal",
+      "Drone Station",
+      "Garage",
+      "Personal Quarters",
+      "High Score Screens",
+      "Extra Arcade Cabinets"
+    ],
+    "Auto Shop": [
+      "Staff Member 1",
+      "Staff Member 2",
+      "Car Lift 1",
+      "Car Lift 2",
+      "Personal Quarters",
+      "Style",
+      "Tint"
+    ],
+    "Agency": [
+      "Armory",
+      "Accommodation",
+      "Vehicle Workshop",
+      "Art",
+      "Wallpaper",
+      "Highlights"
+    ],
+    "Kosatka": [
+      "Sparrow",
+      "Guided Missiles",
+      "Sonar Station",
+      "Weapon Workshop",
+      "Moon Pool Vehicle"
+    ],
+    "Acid Lab": [
+      "Equipment Upgrade",
+      "Name Upgrade",
+      "Delivery Bike Upgrade"
+    ],
+    "Salvage Yard": [
+      "Tow Truck",
+      "Wall Safe",
+      "Staff Upgrade",
+      "Trade Rates"
+    ],
+    "Bail Office": [
+      "Agents",
+      "Holding Cell Upgrade",
+      "Personal Quarters",
+      "Style"
+    ],
+    "Garment Factory": [
+      "Business Setup",
+      "Workshop",
+      "Planning Area"
+    ],
+    "Facility": [
+      "Orbital Cannon",
+      "Security Room",
+      "Lounge",
+      "Sleeping Quarters",
+      "Avenger Storage"
+    ],
+    "Arena Workshop": [
+      "Benny's Mechanic",
+      "Weapons Expert",
+      "Arena Mechanic",
+      "Personal Quarters",
+      "Garage Level B1",
+      "Garage Level B2"
+    ],
+    "Casino Penthouse": [
+      "Lounge Area",
+      "Media Room",
+      "Spa",
+      "Bar and Party Hub",
+      "Private Dealer",
+      "Office",
+      "Garage"
+    ],
+    "High-End Apartment": [
+      "10-Car Garage",
+      "Heist Planning Room",
+      "Style"
+    ]
+  },
+  "lscUpgrades": [
+    "Armor 20%",
+    "Armor 40%",
+    "Armor 60%",
+    "Armor 80%",
+    "Armor 100%",
+    "Brakes Street",
+    "Brakes Sport",
+    "Brakes Race",
+    "Engine EMS 1",
+    "Engine EMS 2",
+    "Engine EMS 3",
+    "Engine EMS 4",
+    "Transmission Street",
+    "Transmission Sport",
+    "Transmission Race",
+    "Turbo Tuning",
+    "Suspension Lowered",
+    "Suspension Street",
+    "Suspension Sport",
+    "Suspension Competition",
+    "Primary Color",
+    "Secondary Color",
+    "Pearlescent",
+    "Wheel Type",
+    "Wheel Color",
+    "Bulletproof Tires",
+    "Tire Smoke",
+    "Windows Light Smoke",
+    "Windows Dark Smoke",
+    "Windows Limo",
+    "Xenon Lights",
+    "Neon Layout",
+    "Neon Color",
+    "Plate Style",
+    "Horn",
+    "Spoiler",
+    "Bumpers",
+    "Skirts",
+    "Hood",
+    "Roof",
+    "Exhaust"
+  ],
+  "bennysUpgrades": [
+    "Benny's Conversion",
+    "Interior Trim",
+    "Dashboard",
+    "Dials",
+    "Doors",
+    "Seats",
+    "Steering Wheel",
+    "Shifter",
+    "Plaques",
+    "Speakers",
+    "Hydraulics",
+    "Engine Block",
+    "Air Filter",
+    "Strut Brace",
+    "Arch Covers",
+    "Aerials",
+    "Tank",
+    "Livery",
+    "Benny's Wheels",
+    "Whitewall Tires",
+    "Custom Tires"
+  ],
+  "hswUpgrades": [
+    "HSW Conversion",
+    "HSW Engine Tune",
+    "HSW Brakes",
+    "HSW Suspension",
+    "HSW Transmission",
+    "HSW Turbo",
+    "HSW Chameleon Paint",
+    "HSW Elite Livery",
+    "HSW Time Trial Completed"
+  ]
+}
